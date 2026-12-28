@@ -602,9 +602,9 @@ flowchart LR
     LI -->|ContentLocation| POOL
     
     RR --> MMAP
-    MMAP -->|&[u8]| CTX
-    HEAP -->|Vec<u8>| CTX
-    POOL -->|&[u8]| CTX
+    MMAP -->|"&[u8]"| CTX
+    HEAP -->|"Vec#60;u8#62;"| CTX
+    POOL -->|"&[u8]"| CTX
     
     DID --> RR
     RR -->|Not Found| ERR
